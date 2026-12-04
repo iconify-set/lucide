@@ -1129,6 +1129,12 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:bug-play */
     case BugPlay = 'lucide:bug-play';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:bug-stop */
+    case BugStop = 'lucide:bug-stop';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:bug-x */
+    case BugX = 'lucide:bug-x';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:building */
     case Building = 'lucide:building';
 
@@ -3514,6 +3520,15 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:grid-3x3-off */
     case Grid_3x3Off = 'lucide:grid-3x3-off';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:grid-lines */
+    case GridLines = 'lucide:grid-lines';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:grid-lines-horizontal */
+    case GridLinesHorizontal = 'lucide:grid-lines-horizontal';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:grid-lines-vertical */
+    case GridLinesVertical = 'lucide:grid-lines-vertical';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:grip */
     case Grip = 'lucide:grip';
 
@@ -3579,6 +3594,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:handle-bottom-right */
     case HandleBottomRight = 'lucide:handle-bottom-right';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:hands-folded */
+    case HandsFolded = 'lucide:hands-folded';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:handshake */
     case Handshake = 'lucide:handshake';
@@ -3741,6 +3759,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:house-plus */
     case HousePlus = 'lucide:house-plus';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:house-plus-center */
+    case HousePlusCenter = 'lucide:house-plus-center';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:house-wifi */
     case HouseWifi = 'lucide:house-wifi';
@@ -4879,14 +4900,26 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation */
     case Navigation = 'lucide:navigation';
 
-    /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation-2 */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/lucide?icon=lucide:navigation-2
+     */
     case Navigation_2 = 'lucide:navigation-2';
 
-    /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation-2-off */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/lucide?icon=lucide:navigation-2-off
+     */
     case Navigation_2Off = 'lucide:navigation-2-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation-off */
     case NavigationOff = 'lucide:navigation-off';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation-vertical */
+    case NavigationVertical = 'lucide:navigation-vertical';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:navigation-vertical-off */
+    case NavigationVerticalOff = 'lucide:navigation-vertical-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:nepali-rupee */
     case NepaliRupee = 'lucide:nepali-rupee';
@@ -5580,6 +5613,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:rectangle-vertical */
     case RectangleVertical = 'lucide:rectangle-vertical';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:rectangle-vertical-arrow-down */
+    case RectangleVerticalArrowDown = 'lucide:rectangle-vertical-arrow-down';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:recycle */
     case Recycle = 'lucide:recycle';
@@ -6664,10 +6700,16 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:square-sparkles */
     case SquareSparkles = 'lucide:square-sparkles';
 
-    /** @see https://icones.js.org/collection/lucide?icon=lucide:square-split-horizontal */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/lucide?icon=lucide:square-split-horizontal
+     */
     case SquareSplitHorizontal = 'lucide:square-split-horizontal';
 
-    /** @see https://icones.js.org/collection/lucide?icon=lucide:square-split-vertical */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/lucide?icon=lucide:square-split-vertical
+     */
     case SquareSplitVertical = 'lucide:square-split-vertical';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:square-square */
@@ -7464,6 +7506,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-star */
     case UserRoundStar = 'lucide:user-round-star';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-stethoscope */
+    case UserRoundStethoscope = 'lucide:user-round-stethoscope';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-x */
     case UserRoundX = 'lucide:user-round-x';
