@@ -1231,6 +1231,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-range */
     case CalendarRange = 'lucide:calendar-range';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-rss */
+    case CalendarRss = 'lucide:calendar-rss';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-search */
     case CalendarSearch = 'lucide:calendar-search';
 
@@ -1245,6 +1248,12 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendars */
     case Calendars = 'lucide:calendars';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:camcorder */
+    case Camcorder = 'lucide:camcorder';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:camcorder-off */
+    case CamcorderOff = 'lucide:camcorder-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:camera */
     case Camera = 'lucide:camera';
@@ -3795,6 +3804,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:image-down */
     case ImageDown = 'lucide:image-down';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:image-exclamation-point */
+    case ImageExclamationPoint = 'lucide:image-exclamation-point';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:image-minus */
     case ImageMinus = 'lucide:image-minus';
