@@ -826,6 +826,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:biceps-flexed */
     case BicepsFlexed = 'lucide:biceps-flexed';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:big-wave */
+    case BigWave = 'lucide:big-wave';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/lucide?icon=lucide:bike
@@ -3759,6 +3762,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:house-cog */
     case HouseCog = 'lucide:house-cog';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:house-crack-ground */
+    case HouseCrackGround = 'lucide:house-crack-ground';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:house-heart */
     case HouseHeart = 'lucide:house-heart';
@@ -7626,6 +7632,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:voicemail */
     case Voicemail = 'lucide:voicemail';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:volcano */
+    case Volcano = 'lucide:volcano';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:volleyball */
     case Volleyball = 'lucide:volleyball';
