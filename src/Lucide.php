@@ -1720,6 +1720,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-dollar-sign */
     case CircleDollarSign = 'lucide:circle-dollar-sign';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-dollar-sign-off */
+    case CircleDollarSignOff = 'lucide:circle-dollar-sign-off';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-dot */
     case CircleDot = 'lucide:circle-dot';
 
@@ -1894,6 +1897,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-small */
     case CircleSmall = 'lucide:circle-small';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-small-off */
+    case CircleSmallOff = 'lucide:circle-small-off';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-speed-lines */
     case CircleSpeedLines = 'lucide:circle-speed-lines';
 
@@ -1911,6 +1917,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circle-x */
     case CircleX = 'lucide:circle-x';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:circles-small */
+    case CirclesSmall = 'lucide:circles-small';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:circuit-board */
     case CircuitBoard = 'lucide:circuit-board';
@@ -2037,6 +2046,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:clock-plus */
     case ClockPlus = 'lucide:clock-plus';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:clock-x */
+    case ClockX = 'lucide:clock-x';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:closed-caption */
     case ClosedCaption = 'lucide:closed-caption';
@@ -2532,6 +2544,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:drumstick */
     case Drumstick = 'lucide:drumstick';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:duck */
+    case Duck = 'lucide:duck';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:dumbbell */
     case Dumbbell = 'lucide:dumbbell';
@@ -3130,6 +3145,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-bookmark */
     case FolderBookmark = 'lucide:folder-bookmark';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-box */
+    case FolderBox = 'lucide:folder-box';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-check */
     case FolderCheck = 'lucide:folder-check';
 
@@ -3573,6 +3591,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:hammer */
     case Hammer = 'lucide:hammer';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:hammer-ball-peen */
+    case HammerBallPeen = 'lucide:hammer-ball-peen';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:hand */
     case Hand = 'lucide:hand';
@@ -4065,6 +4086,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:leafy-green */
     case LeafyGreen = 'lucide:leafy-green';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:leather */
+    case Leather = 'lucide:leather';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:lectern */
     case Lectern = 'lucide:lectern';
@@ -6022,6 +6046,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:shield-alert */
     case ShieldAlert = 'lucide:shield-alert';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:shield-arrow-right-enter */
+    case ShieldArrowRightEnter = 'lucide:shield-arrow-right-enter';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:shield-ban */
     case ShieldBan = 'lucide:shield-ban';
 
@@ -6982,6 +7009,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:table-config */
     case TableConfig = 'lucide:table-config';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:table-dictionary */
+    case TableDictionary = 'lucide:table-dictionary';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:table-of-contents */
     case TableOfContents = 'lucide:table-of-contents';
 
@@ -7318,6 +7348,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:trophy */
     case Trophy = 'lucide:trophy';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:trowel */
+    case Trowel = 'lucide:trowel';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:truck */
     case Truck = 'lucide:truck';
 
@@ -7483,6 +7516,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-plus-2 */
     case UserPlus_2 = 'lucide:user-plus-2';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:user-question-mark */
+    case UserQuestionMark = 'lucide:user-question-mark';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round */
     case UserRound = 'lucide:user-round';
 
@@ -7515,6 +7551,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-plus */
     case UserRoundPlus = 'lucide:user-round-plus';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-question-mark */
+    case UserRoundQuestionMark = 'lucide:user-round-question-mark';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-round-search */
     case UserRoundSearch = 'lucide:user-round-search';
@@ -7680,6 +7719,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:wand-sparkles */
     case WandSparkles = 'lucide:wand-sparkles';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:wardrobe */
+    case Wardrobe = 'lucide:wardrobe';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse */
     case Warehouse = 'lucide:warehouse';
