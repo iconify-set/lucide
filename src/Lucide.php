@@ -2584,6 +2584,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:egg */
     case Egg = 'lucide:egg';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:egg-crack */
+    case EggCrack = 'lucide:egg-crack';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:egg-fried */
     case EggFried = 'lucide:egg-fried';
 

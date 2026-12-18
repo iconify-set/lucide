@@ -15,6 +15,8 @@ composer require iconify-set/lucide
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Lucide` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `lucide` |
-| Icons | 2,198 |
+| Icons | 2,199 |
 | Deprecated icons | 94 (hidden by Iconify, still rendered) |
 | Author | [Lucide Contributors](https://github.com/lucide-icons/lucide) |
 | License | [ISC](https://github.com/lucide-icons/lucide/blob/main/LICENSE) (`ISC`) |
