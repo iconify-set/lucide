@@ -4003,6 +4003,12 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:laptop-minimal-check */
     case LaptopMinimalCheck = 'lucide:laptop-minimal-check';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:laptop-minimal-off */
+    case LaptopMinimalOff = 'lucide:laptop-minimal-off';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:laptop-minimal-x */
+    case LaptopMinimalX = 'lucide:laptop-minimal-x';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:laser */
     case Laser = 'lucide:laser';
 
@@ -4092,6 +4098,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:leather */
     case Leather = 'lucide:leather';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:leather-off */
+    case LeatherOff = 'lucide:leather-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:lectern */
     case Lectern = 'lucide:lectern';
@@ -5197,6 +5206,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:paperclip */
     case Paperclip = 'lucide:paperclip';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:parallelogram */
+    case Parallelogram = 'lucide:parallelogram';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:parasol */
     case Parasol = 'lucide:parasol';
 
@@ -5970,6 +5982,9 @@ enum Lucide: string
      * @see https://icones.js.org/collection/lucide?icon=lucide:search-large
      */
     case SearchLarge = 'lucide:search-large';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:search-plus */
+    case SearchPlus = 'lucide:search-plus';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:search-slash */
     case SearchSlash = 'lucide:search-slash';
