@@ -604,6 +604,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:badge-minus */
     case BadgeMinus = 'lucide:badge-minus';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:badge-off */
+    case BadgeOff = 'lucide:badge-off';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:badge-percent */
     case BadgePercent = 'lucide:badge-percent';
 
@@ -1207,8 +1210,17 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-cog */
     case CalendarCog = 'lucide:calendar-cog';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-day-first */
+    case CalendarDayFirst = 'lucide:calendar-day-first';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-day-last */
+    case CalendarDayLast = 'lucide:calendar-day-last';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-days */
     case CalendarDays = 'lucide:calendar-days';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-dot */
+    case CalendarDot = 'lucide:calendar-dot';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:calendar-fold */
     case CalendarFold = 'lucide:calendar-fold';
@@ -1309,8 +1321,14 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:car-front */
     case CarFront = 'lucide:car-front';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:car-plug */
+    case CarPlug = 'lucide:car-plug';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:car-taxi-front */
     case CarTaxiFront = 'lucide:car-taxi-front';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:car-zap */
+    case CarZap = 'lucide:car-zap';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:caravan */
     case Caravan = 'lucide:caravan';
@@ -7054,6 +7072,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:tag */
     case Tag = 'lucide:tag';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:tag-cog */
+    case TagCog = 'lucide:tag-cog';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:tag-plus */
     case TagPlus = 'lucide:tag-plus';
 
@@ -7500,6 +7521,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-circle-2 */
     case UserCircle_2 = 'lucide:user-circle-2';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:user-clock */
+    case UserClock = 'lucide:user-clock';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:user-cog */
     case UserCog = 'lucide:user-cog';
