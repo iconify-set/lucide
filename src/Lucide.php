@@ -496,6 +496,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:arrows-from-axis-vertical */
     case ArrowsFromAxisVertical = 'lucide:arrows-from-axis-vertical';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:arrows-out-vertical-in-horizontal */
+    case ArrowsOutVerticalInHorizontal = 'lucide:arrows-out-vertical-in-horizontal';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:arrows-to-axis-dashed-horizontal */
     case ArrowsToAxisDashedHorizontal = 'lucide:arrows-to-axis-dashed-horizontal';
 
@@ -657,6 +660,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:banknote */
     case Banknote = 'lucide:banknote';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:banknote-arrow-bend-up-left */
+    case BanknoteArrowBendUpLeft = 'lucide:banknote-arrow-bend-up-left';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:banknote-arrow-down */
     case BanknoteArrowDown = 'lucide:banknote-arrow-down';
@@ -2071,6 +2077,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:closed-caption */
     case ClosedCaption = 'lucide:closed-caption';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:clothes-iron */
+    case ClothesIron = 'lucide:clothes-iron';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:cloud */
     case Cloud = 'lucide:cloud';
 
@@ -3222,6 +3231,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-network */
     case FolderNetwork = 'lucide:folder-network';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-off */
+    case FolderOff = 'lucide:folder-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:folder-open */
     case FolderOpen = 'lucide:folder-open';
@@ -4575,6 +4587,12 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:martini */
     case Martini = 'lucide:martini';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:material-roll */
+    case MaterialRoll = 'lucide:material-roll';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:material-roll-off */
+    case MaterialRollOff = 'lucide:material-roll-off';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:maximize */
     case Maximize = 'lucide:maximize';
@@ -6280,6 +6298,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:smartphone-charging */
     case SmartphoneCharging = 'lucide:smartphone-charging';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:smartphone-music */
+    case SmartphoneMusic = 'lucide:smartphone-music';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:smartphone-nfc */
     case SmartphoneNfc = 'lucide:smartphone-nfc';
 
@@ -7171,6 +7192,9 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:text-initial */
     case TextInitial = 'lucide:text-initial';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:text-margins */
+    case TextMargins = 'lucide:text-margins';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:text-pen */
     case TextPen = 'lucide:text-pen';
 
@@ -7335,6 +7359,9 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:trash-off */
     case TrashOff = 'lucide:trash-off';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:trash-rotate-ccw */
+    case TrashRotateCcw = 'lucide:trash-rotate-ccw';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:tree-deciduous */
     case TreeDeciduous = 'lucide:tree-deciduous';
@@ -7642,11 +7669,17 @@ enum Lucide: string
     /** @see https://icones.js.org/collection/lucide?icon=lucide:users-collaboration */
     case UsersCollaboration = 'lucide:users-collaboration';
 
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:users-plus */
+    case UsersPlus = 'lucide:users-plus';
+
     /** @see https://icones.js.org/collection/lucide?icon=lucide:users-round */
     case UsersRound = 'lucide:users-round';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:users-round-collaboration */
     case UsersRoundCollaboration = 'lucide:users-round-collaboration';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:users-round-plus */
+    case UsersRoundPlus = 'lucide:users-round-plus';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:utensils */
     case Utensils = 'lucide:utensils';
@@ -7767,6 +7800,21 @@ enum Lucide: string
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse */
     case Warehouse = 'lucide:warehouse';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-arrow-down */
+    case WarehouseArrowDown = 'lucide:warehouse-arrow-down';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-arrow-up */
+    case WarehouseArrowUp = 'lucide:warehouse-arrow-up';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-lock */
+    case WarehouseLock = 'lucide:warehouse-lock';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-opened */
+    case WarehouseOpened = 'lucide:warehouse-opened';
+
+    /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-plug */
+    case WarehousePlug = 'lucide:warehouse-plug';
 
     /** @see https://icones.js.org/collection/lucide?icon=lucide:warehouse-waves */
     case WarehouseWaves = 'lucide:warehouse-waves';
